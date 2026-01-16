@@ -24,7 +24,7 @@ const Hero = () => {
                     </div>
                     <div className="md:w-1/2 mt-8 md:mt-0 flex justify-center">
                         {/* Placeholder for Hero Image */}
-                        <div className="w-64 h-64 md:w-80 md:h-80 bg-orange-100 rounded-full flex items-center justify-center border-4 border-white shadow-xl">
+                        <div className="w-64 h-64 md:w-80 md:h-80 bg-orange-100 rounded-none flex items-center justify-center border-4 border-white shadow-xl">
                             <span className="text-6xl">🔮</span>
                         </div>
                     </div>
