@@ -3,24 +3,19 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --astro-yellow: #fdc800; /* Astroyogi Gold/Yellow */
+  --astro-black: #212121; /* Footer/Text */
+  --astro-orange: #ff5722; /* Accents */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-astro-yellow: var(--astro-yellow);
+  --color-astro-black: var(--astro-black);
+  --color-astro-orange: var(--astro-orange);
 }
 
 body {
-  background: var(--background);
   color: var(--foreground);
+  background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
