@@ -41,8 +41,8 @@ const Header = () => {
                 {/* LOGO */}
                 <div className="flex items-center">
                     <Link href="/" className="text-2xl font-bold tracking-tight">
-                        <span className="text-black">Sidharth</span>
-                        <span className="text-astro-yellow">Yogi</span>
+                        <span className="text-black">Astro</span>
+                        <span className="text-astro-yellow">Revo</span>
                     </Link>
                 </div>
 
